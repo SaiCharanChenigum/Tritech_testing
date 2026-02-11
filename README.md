@@ -1,4 +1,4 @@
-### Instructions
+#### Instructions
 
 1. Clone the repository by running
     ```
