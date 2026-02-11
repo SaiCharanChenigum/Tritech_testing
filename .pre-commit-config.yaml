@@ -1,7 +1,22 @@
+default_install_hook_types: [pre-commit, pre-push]
+
 repos:
-  # ----------------------------
-  # General file hygiene checks
-  # ----------------------------
+  - repo: local
+    hooks:
+    - id: block-main-push
+      name: Block push to main
+      entry: bash -c '
+        while read local_ref local_sha remote_ref remote_sha
+        do
+          if [[ "$remote_ref" == "refs/heads/main" ]]; then
+            echo "❌ Pushing directly to main is not allowed."
+            exit 1
+          fi
+        done'
+
+      language: system
+      stages: [pre-push]
+
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
     hooks:
