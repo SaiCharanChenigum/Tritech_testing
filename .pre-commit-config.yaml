@@ -33,19 +33,19 @@ repos:
     rev: 23.12.1
     hooks:
       - id: black
-        files: ^fastapi/
+        files: ^backend/
 
   - repo: https://github.com/pycqa/isort
     rev: 5.13.2
     hooks:
       - id: isort
-        files: ^fastapi/
+        files: ^backend/
 
   - repo: https://github.com/pycqa/flake8
     rev: 6.1.0
     hooks:
       - id: flake8
-        files: ^fastapi/
+        files: ^backend/
 
   # ----------------------------
   # Frontend (Flutter / Dart)
