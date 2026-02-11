@@ -1,0 +1,50 @@
+repos:
+  # ----------------------------
+  # General file hygiene checks
+  # ----------------------------
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-merge-conflict
+
+  # ----------------------------
+  # Backend (Python - FastAPI)
+  # ----------------------------
+  - repo: https://github.com/psf/black
+    rev: 23.12.1
+    hooks:
+      - id: black
+        files: ^fastapi/
+
+  - repo: https://github.com/pycqa/isort
+    rev: 5.13.2
+    hooks:
+      - id: isort
+        files: ^fastapi/
+
+  - repo: https://github.com/pycqa/flake8
+    rev: 6.1.0
+    hooks:
+      - id: flake8
+        files: ^fastapi/
+
+  # ----------------------------
+  # Frontend (Flutter / Dart)
+  # ----------------------------
+  # - repo: local
+  #   hooks:
+  #     - id: dart-format
+  #       name: dart format
+  #       entry: dart format
+  #       language: system
+  #       files: ^flutter/.*\.dart$
+
+  #     - id: flutter-analyze
+  #       name: flutter analyze
+  #       entry: bash -c "cd flutter && flutter analyze"
+  #       language: system
+  #       pass_filenames: false

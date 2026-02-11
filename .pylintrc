@@ -1,0 +1,6 @@
+[DESIGN]
+max-locals=20
+max-returns=8
+max-branches=12
+max-arguments=6
+max-statements=60

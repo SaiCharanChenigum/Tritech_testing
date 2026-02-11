@@ -1,0 +1,18 @@
+{
+    "editor.fontSize": 20,
+
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+        "source.fixAll": true,
+        "source.organizeImports": true
+    },
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+
+    "python.linting.pylintCategorySeverity.refactor": "error",
+    "python.linting.pylintCategorySeverity.warning": "warning",
+    "python.linting.pylintCategorySeverity.convention": "information"
+
+}
