@@ -1,9 +1,11 @@
+from app.api.user import router as user_router
 from fastapi import FastAPI
 
 app = FastAPI()
 
+app.include_router(user_router)
+
 
 @app.get("/")
-def read_root():
-    return {"message": "FastAPI server is running 🚀"}
-
+def root():
+    return {"message": "Server is running 🚀"}
