@@ -1,12 +1,11 @@
-from app.api.user import router as user_router
+from app.routes import api_router as api_v1_router
 from fastapi import FastAPI
 
 app = FastAPI()
 
-app.include_router(user_router)
+app.include_router(api_v1_router)  # Include the v1 API router
 
 
 @app.get("/")
 def root():
     return {"message": "Server is running🚀"}
-

@@ -10,7 +10,7 @@ class User(BaseModel):
 class UserCreateRequest(BaseModel):
     name: str = Field(..., min_length=2, max_length=50)
     mobile: str = Field(..., min_length=10, max_length=15)
-    age: int = Field(..., ge=0, le=120)
+    age: int = Field(..., g=0, le=120)
 
 
 class UserGetResponse(BaseModel):

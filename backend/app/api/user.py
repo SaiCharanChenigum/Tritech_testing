@@ -2,7 +2,7 @@ import app.services.user as user_service
 from app.dto.user import UserCreateRequest, UserCreateResponse, UserGetResponse
 from fastapi import APIRouter
 
-router = APIRouter(prefix="/user", tags=["User"])
+router = APIRouter(prefix="/users", tags=["User"])
 
 
 @router.get("", response_model=UserGetResponse)
